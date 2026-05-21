@@ -174,11 +174,12 @@ class DashboardWindow(QMainWindow):
     # ── System tray ──
 
     def _setup_tray(self):
-        if hasattr(sys, "_MEIPASS"):
-            base_path = getattr(sys, "_MEIPASS")
-        else:
-            base_path = os.path.abspath(".")
-        icon = QIcon(os.path.join(base_path, "icon.ico"))
+        # if hasattr(sys, "_MEIPASS"):
+        #     base_path = getattr(sys, "_MEIPASS")
+        # else:
+        #     base_path = os.path.abspath(".")
+        # icon = QIcon(os.path.join(base_path, "icon.ico"))
+        icon = QIcon("./icon.ico")
         self.setWindowIcon(icon)
         self.tray = QSystemTrayIcon(self)
         self.tray.setIcon(icon)
